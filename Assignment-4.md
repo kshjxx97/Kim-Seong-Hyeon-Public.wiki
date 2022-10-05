@@ -1,7 +1,5 @@
 3.5.1.1 Vector
 
-![image](https://user-images.githubusercontent.com/112981399/193980034-b351ec20-198c-4966-ba72-d31d8c2eb88a.png)
-
 ![image](https://user-images.githubusercontent.com/112981399/193980261-86be816f-8055-4a64-b40a-d24a571be2b9.png)
 
 3.5.1.2 Proj4
