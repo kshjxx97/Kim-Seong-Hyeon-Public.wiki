@@ -1,8 +1,8 @@
 1.
-https://user-images.githubusercontent.com/112919897/198207931-412c93e6-8413-4b15-a24f-0b3fd6fdcf1c.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909511-d357b057-b0e6-43a3-9492-32293ec4190c.png)
 
 2.
-https://user-images.githubusercontent.com/112919897/198207995-8b2dbf9f-57b5-49d7-a2bf-55cc973f90a6.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909519-5dff7627-ead6-4b8c-a085-ec006ad68a6d.png)
 
 3.
 https://user-images.githubusercontent.com/112919897/198208016-26214876-2d42-4a3c-967b-3bb5fe2b7c00.jpg
