@@ -5,24 +5,24 @@
 ![image](https://user-images.githubusercontent.com/112981399/198909519-5dff7627-ead6-4b8c-a085-ec006ad68a6d.png)
 
 3.
-https://user-images.githubusercontent.com/112919897/198208016-26214876-2d42-4a3c-967b-3bb5fe2b7c00.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909528-e11e8f94-aaab-46c5-bc71-5bc1f41758fc.png)
 
 4.
-https://user-images.githubusercontent.com/112919897/198208040-48535446-0366-4e1a-ab24-0c31bc22d3e0.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909537-67309b39-ddfb-4eb9-b673-079101c70903.png)
 
 5.
-https://user-images.githubusercontent.com/112919897/198208108-7b1e40e0-bf75-4ab6-ab16-d8b3cf4c78ef.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909542-48cd06cb-28ea-4dc4-aa83-abd14179ef55.png)
 
 6.
-https://user-images.githubusercontent.com/112919897/198208135-e93d13ba-6a3f-4c92-90e9-a3901de2e2fc.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909548-228a3b7c-a15c-444f-acd7-cefaa3650b82.png)
 
 7.
-https://user-images.githubusercontent.com/112919897/198208152-77378264-541e-4774-83de-4d2efbc20c2b.jpg
+![image](https://user-images.githubusercontent.com/112981399/198909552-02655e4d-9f96-4b01-8d4b-97049253f5b7.png)
 
 8.
-https://user-images.githubusercontent.com/112919897/198210735-be94427d-a4ea-42f2-a1e8-3e4ec2280d36.png
+![image](https://user-images.githubusercontent.com/112981399/198909559-a0425e42-c9e2-4444-a95a-8590502c0822.png)
 
 9.
-https://user-images.githubusercontent.com/112919897/198208304-f38305c1-a75d-4bf9-95ba-2588b62d28c1.png
+![image](https://user-images.githubusercontent.com/112981399/198909570-7f9e74f9-42dd-4f3f-8167-41fb945870de.png)
 
 
